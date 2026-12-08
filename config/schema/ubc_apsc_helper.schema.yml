@@ -4,25 +4,26 @@ ubc_apsc_helper.settings:
   mapping:
     ubc_apsc_helper:
       type: mapping
+      label: 'Settings'
       mapping:
         external_stylesheet_load:
           type: boolean
           label: 'Load external stylesheet'
         external_stylesheet_url:
-          type: text
+          type: string
           label: 'External stylesheet URL'
         external_stylesheet_body_class:
-          type: text
-          label: 'Additional &lt;body&gt; class'
+          type: string
+          label: 'Additional <body> class'
         cookiebot_load:
           type: boolean
           label: 'Load cookiebot'
         cookiebot_datacbid:
-          type: text
+          type: string
           label: 'Cookiebot data-cbid (cookiebot ID for this domain)'
         cookiebot_user_roles:
           type: sequence
           label: 'Load cookiebot script for these user roles'
           sequence:
-            type: checkbox
-            label: 'User role'
+            type: string
+            label: 'User role ID'
