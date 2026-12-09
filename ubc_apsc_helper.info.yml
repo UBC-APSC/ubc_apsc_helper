@@ -4,9 +4,4 @@ description: Helper module for offering site customisations without affecting ot
 configure: ubc_apsc_helper.form
 package: 'UBC APSC'
 
-core_version_requirement: ^10 || ^11
-
-# Information added for reference
-version: '2.4.1'
-project: 'ubc_apsc_helper'
-datestamp: 1787869872
+core_version_requirement: ^10.4 || ^11
