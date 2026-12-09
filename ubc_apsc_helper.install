@@ -1,0 +1,19 @@
+<?php
+
+/**
+ * @file
+ * Install, update and uninstall functions for the UBC APSC helper module.
+ */
+
+/**
+ * Normalize stored cookiebot user roles to a plain list of role IDs.
+ */
+function ubc_apsc_helper_update_10001(): void {
+  $config = \Drupal::configFactory()->getEditable('ubc_apsc_helper.settings');
+  $roles = $config->get('ubc_apsc_helper.cookiebot_user_roles');
+  if (is_array($roles)) {
+    $config->set('ubc_apsc_helper.cookiebot_user_roles', array_values(array_filter($roles)))->save();
+  }
+}
+
+?>
